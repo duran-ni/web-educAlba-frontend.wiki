@@ -7,7 +7,11 @@ El frontend tiene dos niveles de tests:
 | **Unitarios y de componentes** | Vitest + Vue Test Utils (jsdom) | 431 tests en 80 archivos | Cada pieza por separado: componentes, vistas, layouts, router, servicios, store, composables y utilidades |
 | **End-to-end** | Playwright | 71 tests en 14 archivos × 3 navegadores = **213 ejecuciones** | Recorridos completos en un navegador real, como lo haría un usuario |
 
-Cobertura de los tests unitarios: **100 %** de sentencias, ramas, funciones y líneas.
+Cobertura de los tests unitarios:
+
+| Sentencias | Ramas | Funciones | Líneas |
+|------------|-------|-----------|--------|
+| 100 % (1347/1347) | 100 % (1093/1093) | 100 % (374/374) | 100 % (1271/1271) |
 
 ![Cobertura de tests del frontend](https://raw.githubusercontent.com/duran-ni/web-educAlba-frontend/main/src/assets/coverage-frontend.png)
 

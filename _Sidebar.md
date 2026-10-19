@@ -7,6 +7,12 @@
 - [Guía de instalación](Guía-de-instalación)
 - [Solución de problemas](Solución-de-problemas)
 
+**Proyecto**
+- [Gestión del proyecto](Gestión-del-proyecto)
+- [Diseño y prototipos](Diseño-y-prototipos)
+- [Diagramas](Diagramas)
+- [Limitaciones y próximos pasos](Limitaciones-y-próximos-pasos)
+
 **Cómo está construido**
 - [Arquitectura](Arquitectura)
 - [Autenticación y rutas](Autenticación-y-rutas)

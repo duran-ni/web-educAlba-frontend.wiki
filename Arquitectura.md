@@ -6,6 +6,24 @@ El código está organizado en **capas con una responsabilidad cada una**, y la 
 
 ---
 
+## 💻 Tecnologías
+
+| Categoría | Tecnología |
+|-----------|-----------|
+| Framework | Vue 3 (Composition API, `<script setup>`) |
+| Build | Vite |
+| Enrutado | Vue Router 4 (lazy loading y guards de autenticación y de rol) |
+| Estado global | Pinia |
+| Peticiones HTTP | Axios (instancia única con interceptores) |
+| Estilos | Sass (SCSS modular) + metodología BEM, mobile-first |
+| Tests unitarios y de componentes | Vitest + Vue Test Utils + jsdom |
+| Tests end-to-end | Playwright (Chromium, Firefox y WebKit) |
+| Cobertura | @vitest/coverage-v8 |
+| Calidad de código | ESLint + Prettier |
+| CI | GitHub Actions |
+
+---
+
 ## 🧅 Capas
 
 ```mermaid
@@ -58,6 +76,32 @@ flowchart TB
 - Si cambia cómo se gestiona una sesión caducada, solo `http.js`.
 
 Y en los tests se puede simular un servicio entero con `vi.mock` sin tocar Axios.
+
+---
+
+## 📁 Estructura de carpetas
+
+```
+src
+├── assets          # Imágenes y logo
+├── components      # Componentes reutilizables, agrupados por área
+│   ├── about       ├── auth        ├── footer      ├── gallery
+│   ├── header      ├── home        ├── methodology ├── student
+│   ├── teacher     └── workshop
+├── composables     # Lógica reutilizable (useDashboardSummaryStream)
+├── config          # Constantes compartidas (roles, datos de contacto)
+├── layouts         # PublicLayout, UserLayout, AdminLayout
+├── router          # Rutas y guards de autenticación y de rol
+├── services        # Llamadas a la API, una por recurso (auth, workshops…)
+├── stores          # Store de Pinia (auth)
+├── styles          # SCSS: abstracts (variables, mixins), base, components
+├── utils           # Funciones puras (formato de fechas y horas)
+└── views           # Vistas por área: public, auth, user, admin
+
+e2e                 # Tests end-to-end de Playwright: admin, auth, public y panel de la familia
+```
+
+Cada carpeta tiene su propia carpeta `__tests__` con los tests de sus archivos.
 
 ---
 
@@ -128,5 +172,4 @@ Vite genera un archivo JavaScript separado por vista, que solo se descarga cuand
 
 ## 🗺️ Diagramas relacionados
 
-- [Diagrama de casos de uso](https://github.com/duran-ni/web-educAlba-frontend#-diagramas-del-proyecto) en el README.
-- [Diagramas de secuencia](https://github.com/duran-ni/web-educAlba-backend#-diagramas-de-secuencia) en el README del backend: cada uno empieza en el componente de Vue y termina en la base de datos.
+En la página [Diagramas](Diagramas) están el diagrama de casos de uso y el de capas, y los enlaces a los diagramas de secuencia del backend, que empiezan en el componente de Vue y terminan en la base de datos.

@@ -80,7 +80,7 @@ La aplicación tiene **48 componentes**, **17 vistas** y **3 layouts**. Todos us
 | Componente | Qué hace |
 |------------|----------|
 | `GalleryGrid` | Carpetas de la web pública con paginación "Cargar más" |
-| `GalleryFolderCard` | Tarjeta de carpeta con sus dos fotos más recientes |
+| `GalleryFolderCard` | Tarjeta de carpeta con sus dos fotos más recientes. Si una es un vídeo, no se reproduce en la rejilla: se muestra una imagen fija que Cloudinary genera a partir del primer fotograma, cambiando la extensión de la URL a `.jpg` |
 | `GalleryPhotoCard` | Foto (`<img>`) o vídeo (`<video controls>`). El pie de foto se usa como texto alternativo |
 | `AdminGalleryFolderCard` | Carpeta en el panel, con su portada (o la foto más reciente si no hay portada) |
 | `AdminGalleryFolderDetail` | Contenido de una carpeta: elegir portada, editar y borrar fotos, borrar la carpeta |

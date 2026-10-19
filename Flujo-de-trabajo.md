@@ -1,27 +1,13 @@
 # 🔄 Flujo de trabajo
 
-Cómo se ha organizado el desarrollo del frontend: diseño previo, planificación en Jira, control de versiones con Git y comprobación automática con GitHub Actions.
+Cómo se ha organizado el desarrollo del frontend en el día a día: control de versiones con Git y comprobación automática con GitHub Actions.
 
 ---
 
-## 🎨 Diseño antes de programar
+## 📋 Planificación y diseño
 
-Antes de escribir código se hicieron prototipos de todas las vistas y el diseño final en **Figma**. De ahí salieron la paleta, las tipografías y el estilo "cuaderno" que luego se trasladaron a `_variables.scss` y a los mixins.
-
----
-
-## 📋 Planificación en Jira
-
-El proyecto completo (frontend y backend) se gestionó con metodología ágil en Jira:
-
-| Nivel | Cantidad |
-|-------|----------|
-| Épicas | 17: infraestructura, seguridad y una por cada vista de la web |
-| Historias de usuario | 59, con criterios de aceptación en formato Gherkin (*Dado / Cuando / Entonces*) |
-| Tareas y subtareas | 217 |
-| Sprints | 3 |
-
-Cada subtarea se corresponde con **una rama** y sus **commits atómicos**.
+- Antes de programar se diseñaron todas las vistas: ver [Diseño y prototipos](Diseño-y-prototipos).
+- El trabajo se planificó en Jira con 17 épicas, 59 historias de usuario y 217 tareas y subtareas, repartidas en 3 sprints. **Cada subtarea se corresponde con una rama y sus commits atómicos.** Detalle en [Gestión del proyecto](Gestión-del-proyecto).
 
 ---
 

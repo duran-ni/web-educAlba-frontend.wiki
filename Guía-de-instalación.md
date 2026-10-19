@@ -1,6 +1,6 @@
 # 🛠️ Guía de instalación
 
-Esta guía amplía la sección de instalación del [README](https://github.com/duran-ni/web-educAlba-frontend#readme).
+Guía completa para poner en marcha el frontend en local. El [README](https://github.com/duran-ni/web-educAlba-frontend#readme) tiene un resumen rápido de estos pasos.
 
 ---
 

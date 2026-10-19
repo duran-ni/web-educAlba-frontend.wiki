@@ -73,7 +73,25 @@ flowchart TB
 
 **¿Por qué así?** Antes de usar layouts anidados, `App.vue` tenía que calcular qué cabecera mostrar según la ruta. Ahora `App.vue` solo contiene `<RouterView />`, y añadir una pantalla nueva a un área es añadir una ruta hija: hereda la cabecera, el pie y la protección de su padre.
 
-La tabla completa de rutas está en el [README](https://github.com/duran-ni/web-educAlba-frontend#️-rutas-de-la-aplicación).
+### Todas las rutas
+
+| Ruta | Vista | Acceso |
+|------|-------|--------|
+| `/` | Inicio | Público |
+| `/talleres` | Talleres (calendario, listado e inscripción) | Público |
+| `/refuerzo` | Refuerzo por etapas | Público |
+| `/quienes-somos` | Quiénes somos | Público |
+| `/que-hacemos` | Qué hacemos | Público |
+| `/galeria` | Galería (carpetas) | Público |
+| `/galeria/:folderId` | Fotos y vídeos de una carpeta | Público |
+| `/contacto` | Contacto y mapa | Público |
+| `/login` · `/registro` | Login y registro | Público |
+| `/recuperar-contrasena` · `/restablecer-contrasena` | Recuperación de contraseña | Público |
+| `/dashboard` | Panel de la familia | Rol `ALUMNO_FAMILIA` |
+| `/admin` | Panel de administración: indicadores, talleres, inscripciones y profesores | Rol `ADMINISTRADOR` |
+| `/admin/alumnos` | Gestión de alumnos | Rol `ADMINISTRADOR` |
+| `/admin/galeria` | Gestión de la galería | Rol `ADMINISTRADOR` |
+| `/*` | Página 404 | Público |
 
 ---
 
